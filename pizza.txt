@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>PIZZA BY SLICE</h2>
+
+<form>
+  <label for="fname">Full name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  
+  <label for="lname">Email:</label><br>
+  <input type="text" id="em" name="em"><br>
+  
+  <label for="lname">Phone Number:</label><br>
+  <input type="text" id="num" name="num"><br>
+  
+  <label for="lname">Age:</label><br>
+  <input type="number" id="age" name="age" min ="7" max ="99"><br><br><hr><br><br>
+  
+  <label for="crust">Crust Type:</label><br>
+  <select name="crust" id="crust" >
+    <option value="v" checked disabled>Thin</option>
+    <option value="s">Thick</option>
+    <option value="o">Stuffed</option>
+    <option value="a">Gluten - Free</option>
+  </select>
+  <br><br>
+  
+  <label for="sus">Sauce:</label>
+  <select name="sus" id="sus">
+    <optgroup label="Classic">
+      <option value="Tomato,">Tomato,</option>
+      <option value="Pesto">Pesto</option>
+    </optgroup>
+    
+    <optgroup label="Special">
+      <option value="Barbecue">Barbecue</option>
+      <option value="Garlic White">Garlic White</option>
+    </optgroup>
+  </select>
+  <br><br><br>
+  
+   <label for="top">Toppings:</label><br><br>
+  <input type="checkbox" name="cheese" checked disabled>Cheese <br>
+         <input type="checkbox" name="Pepperoni">Pepperoni<br>
+         <input type="checkbox" name="Mushrooms">Mushrooms<br>
+         <input type="checkbox" name="Onions">Onions<br>
+         <input type="checkbox" name="BellPeppers">Bell Peppers<br>
+         <input type="checkbox" name="Olives">Olives<br>
+         <input type="checkbox" name="Bacon">Bacon<br>
+         <input type="checkbox" name="Pineapple" title="Warning: Pineapple on pizza is controversial!">Pineapple<br><br>
+  
+ <label for="del">Delivery Method:</label><br><br>  
+   <div id="DeliverMeth">
+     <div id="arrangeme">
+        <div><input type="radio" name="deliver"> Home Delivery</div>
+        <div><input type="radio" name="deliver"> Store Pickup</div> <br><br>
+     </div>
+
+     <textarea name="addressme" id="Address" rows="3" placeholder="Enter your Address"></textarea><br>
+     <label for="Address"></label> <br>
+    </div><hr>
+    
+<label for="pi">Payment Method:</label><br><br>  
+    <select name="pi" id="pi" >
+    <option value="g">Credit Card</option>
+    <option value="h">Gacsh</option>
+    <option value="j">Cash on Delivery</option>
+  </select>
+  <br><br>
+  
+</form>
+
+
+
+</body>
+</html>
+
